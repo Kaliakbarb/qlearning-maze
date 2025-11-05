@@ -3,3 +3,4 @@
 - fix edge case handling
 - rework input parsing
 - rework docs wording
+- rework error handling
