@@ -4,3 +4,4 @@
 - rework input parsing
 - rework docs wording
 - rework error handling
+- clean up docs wording
