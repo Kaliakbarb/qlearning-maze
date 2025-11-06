@@ -1,3 +1,4 @@
 # TODO
 
 - [ ] add screenshots to the readme
+- [ ] add a CI workflow
