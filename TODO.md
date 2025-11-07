@@ -3,3 +3,4 @@
 - [ ] add screenshots to the readme
 - [ ] add a CI workflow
 - [ ] performance pass
+- [ ] keyboard shortcuts
