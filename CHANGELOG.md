@@ -5,3 +5,4 @@
 - rework docs wording
 - rework error handling
 - clean up docs wording
+- simplify state handling
