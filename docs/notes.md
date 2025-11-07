@@ -5,3 +5,4 @@
 - should test this on windows at some point
 - profiled the slow path, most of the time is IO
 - edge case: empty input used to crash, fixed
+- wrote down ideas from a blog post I read today
