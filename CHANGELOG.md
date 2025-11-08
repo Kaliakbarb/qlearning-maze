@@ -7,3 +7,4 @@
 - clean up docs wording
 - simplify state handling
 - improve docs wording
+- fix state handling
