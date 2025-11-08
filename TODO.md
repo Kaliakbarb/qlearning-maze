@@ -6,3 +6,4 @@
 - [ ] keyboard shortcuts
 - [ ] better error messages
 - [ ] add tests
+- [ ] add examples to the readme
