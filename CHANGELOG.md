@@ -8,3 +8,4 @@
 - simplify state handling
 - improve docs wording
 - fix state handling
+- refine error handling
