@@ -10,3 +10,4 @@
 - [ ] dark mode
 - [ ] package it properly
 - [ ] handle unicode input
+- [ ] add colors to output
