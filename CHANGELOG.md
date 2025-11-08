@@ -6,3 +6,4 @@
 - rework error handling
 - clean up docs wording
 - simplify state handling
+- improve docs wording
