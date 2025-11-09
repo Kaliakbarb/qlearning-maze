@@ -10,3 +10,4 @@
 - fix state handling
 - refine error handling
 - tighten state handling
+- simplify validation
