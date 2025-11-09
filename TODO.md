@@ -14,3 +14,4 @@
 - [ ] refactor into modules
 - [ ] publish a small demo
 - [ ] support a config file
+- [ ] add screenshots to the readme
