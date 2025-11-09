@@ -9,3 +9,4 @@
 - improve docs wording
 - fix state handling
 - refine error handling
+- tighten state handling
