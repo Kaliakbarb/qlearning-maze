@@ -11,3 +11,4 @@
 - refine error handling
 - tighten state handling
 - simplify validation
+- clean up validation
