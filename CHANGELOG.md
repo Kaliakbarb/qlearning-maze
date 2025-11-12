@@ -14,3 +14,4 @@
 - clean up validation
 - fix naming
 - tweak state handling
+- adjust output formatting
