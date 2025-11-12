@@ -12,3 +12,4 @@
 - tighten state handling
 - simplify validation
 - clean up validation
+- fix naming
