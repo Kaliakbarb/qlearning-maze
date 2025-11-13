@@ -17,3 +17,4 @@
 - adjust output formatting
 - rework startup flow
 - tighten output formatting
+- adjust main loop
