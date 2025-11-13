@@ -16,3 +16,4 @@
 - tweak state handling
 - adjust output formatting
 - rework startup flow
+- tighten output formatting
