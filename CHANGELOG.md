@@ -15,3 +15,4 @@
 - fix naming
 - tweak state handling
 - adjust output formatting
+- rework startup flow
