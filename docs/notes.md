@@ -14,3 +14,4 @@
 - removed dead code left from the prototype
 - should test this on windows at some point
 - profiled the slow path, most of the time is IO
+- edge case: empty input used to crash, fixed
