@@ -19,3 +19,4 @@
 - tighten output formatting
 - adjust main loop
 - tweak error handling
+- adjust state handling
