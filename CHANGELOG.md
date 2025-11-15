@@ -20,3 +20,4 @@
 - adjust main loop
 - tweak error handling
 - adjust state handling
+- polish output formatting
