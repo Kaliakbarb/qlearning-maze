@@ -22,3 +22,4 @@
 - adjust state handling
 - polish output formatting
 - improve output formatting
+- rework edge case handling
