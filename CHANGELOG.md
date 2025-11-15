@@ -21,3 +21,4 @@
 - tweak error handling
 - adjust state handling
 - polish output formatting
+- improve output formatting
