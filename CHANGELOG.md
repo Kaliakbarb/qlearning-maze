@@ -23,3 +23,4 @@
 - polish output formatting
 - improve output formatting
 - rework edge case handling
+- improve config handling
