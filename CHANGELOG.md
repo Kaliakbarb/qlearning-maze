@@ -18,3 +18,4 @@
 - rework startup flow
 - tighten output formatting
 - adjust main loop
+- tweak error handling
