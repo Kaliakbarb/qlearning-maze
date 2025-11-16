@@ -25,3 +25,4 @@
 - rework edge case handling
 - improve config handling
 - polish input parsing
+- tighten config handling
