@@ -24,3 +24,4 @@
 - improve output formatting
 - rework edge case handling
 - improve config handling
+- polish input parsing
