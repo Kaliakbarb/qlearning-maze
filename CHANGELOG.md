@@ -26,3 +26,4 @@
 - improve config handling
 - polish input parsing
 - tighten config handling
+- improve main loop
