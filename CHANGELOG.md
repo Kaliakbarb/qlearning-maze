@@ -28,3 +28,4 @@
 - tighten config handling
 - improve main loop
 - refine main loop
+- refine output formatting
