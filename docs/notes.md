@@ -20,3 +20,4 @@
 - found a nicer color palette, may switch later
 - tried an alternative layout, kept the simple one
 - renamed things until the code read like a sentence
+- sketched v2 of the interface on paper
