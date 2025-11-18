@@ -23,3 +23,4 @@
 - [ ] add examples to the readme
 - [ ] dark mode
 - [ ] package it properly
+- [ ] handle unicode input
