@@ -30,3 +30,4 @@
 - refine main loop
 - refine output formatting
 - clean up config handling
+- clean up startup flow
