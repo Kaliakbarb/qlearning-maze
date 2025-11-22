@@ -32,3 +32,4 @@
 - clean up config handling
 - clean up startup flow
 - simplify startup flow
+- refine naming
