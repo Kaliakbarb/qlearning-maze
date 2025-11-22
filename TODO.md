@@ -27,3 +27,4 @@
 - [ ] add colors to output
 - [ ] refactor into modules
 - [ ] publish a small demo
+- [ ] support a config file
