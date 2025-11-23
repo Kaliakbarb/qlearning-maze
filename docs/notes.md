@@ -28,3 +28,4 @@
 - wrote down ideas from a blog post I read today
 - thought about a plugin system - overkill for now
 - found a nicer color palette, may switch later
+- tried an alternative layout, kept the simple one
