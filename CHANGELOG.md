@@ -33,3 +33,4 @@
 - clean up startup flow
 - simplify startup flow
 - refine naming
+- tighten startup flow
