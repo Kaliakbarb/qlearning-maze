@@ -34,3 +34,4 @@
 - simplify startup flow
 - refine naming
 - tighten startup flow
+- fix error handling
