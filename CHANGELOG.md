@@ -37,3 +37,4 @@
 - fix error handling
 - polish error handling
 - fix validation
+- polish help text
