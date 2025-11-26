@@ -40,3 +40,4 @@
 - polish help text
 - tweak input parsing
 - improve state handling
+- simplify error handling
