@@ -42,3 +42,4 @@
 - improve state handling
 - simplify error handling
 - tighten validation
+- clean up naming
