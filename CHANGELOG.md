@@ -39,3 +39,4 @@
 - fix validation
 - polish help text
 - tweak input parsing
+- improve state handling
