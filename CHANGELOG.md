@@ -41,3 +41,4 @@
 - tweak input parsing
 - improve state handling
 - simplify error handling
+- tighten validation
