@@ -32,3 +32,4 @@
 - [ ] add a CI workflow
 - [ ] performance pass
 - [ ] keyboard shortcuts
+- [ ] better error messages
