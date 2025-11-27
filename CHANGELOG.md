@@ -43,3 +43,4 @@
 - simplify error handling
 - tighten validation
 - clean up naming
+- rework naming
