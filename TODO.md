@@ -33,3 +33,4 @@
 - [ ] performance pass
 - [ ] keyboard shortcuts
 - [ ] better error messages
+- [ ] add tests
