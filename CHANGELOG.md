@@ -44,3 +44,4 @@
 - tighten validation
 - clean up naming
 - rework naming
+- clean up input parsing
