@@ -45,3 +45,4 @@
 - clean up naming
 - rework naming
 - clean up input parsing
+- tweak edge case handling
