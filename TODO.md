@@ -40,3 +40,4 @@
 - [ ] handle unicode input
 - [ ] add colors to output
 - [ ] refactor into modules
+- [ ] publish a small demo
