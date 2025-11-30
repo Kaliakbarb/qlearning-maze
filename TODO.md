@@ -42,3 +42,4 @@
 - [ ] refactor into modules
 - [ ] publish a small demo
 - [ ] add examples to the readme
+- [ ] publish a small demo
