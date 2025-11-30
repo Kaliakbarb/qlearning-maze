@@ -44,3 +44,4 @@
 - [ ] add examples to the readme
 - [ ] publish a small demo
 - [ ] performance pass
+- [ ] performance pass
