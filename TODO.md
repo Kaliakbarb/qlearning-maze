@@ -41,3 +41,4 @@
 - [ ] add colors to output
 - [ ] refactor into modules
 - [ ] publish a small demo
+- [ ] add examples to the readme
