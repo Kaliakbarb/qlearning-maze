@@ -47,3 +47,4 @@
 - clean up input parsing
 - tweak edge case handling
 - fix validation
+- tighten state handling
